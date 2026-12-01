@@ -1,16 +1,16 @@
 ---
 title: "Hawks (2023)"
-date: 2026-10-14
+date: 2026-11-30
 draft: false
 description: "Experience sampling (ESM) dataset by Hawks (2023) on momentary cognition, context, stress: 122 participants (adults), 30 time points over 10 days, sampled 3x/day fixed time windows. Harmonized and openly available via openESM."
 dataset_id: "0003_hawks"
 dataset_version: "1.0.0"
-date_modified: "2026-10-14"
+date_modified: "2026-11-30"
 first_author: "Hawks"
 year: 2023
 paper_doi: "https://doi.org/10.1016/j.bpsc.2022.12.002"
 zenodo_doi: "10.5281/zenodo.17347389"
-license: "CC BY-NC 4.0"
+license: "MIT"
 link_to_data: "https://github.com/zwihawks/PredictingMomentaryCog"
 n_participants: 122
 n_time_points: 30
@@ -58,7 +58,7 @@ participants: "adults"
 <ul>
 <li><strong>Cross-sectional Data:</strong> unclear</li>
 <li><strong>Passive Sensor Data:</strong> no</li>
-<li><strong>License:</strong> CC BY-NC 4.0</li>
+<li><strong>License:</strong> MIT</li>
 </ul>
 <div class="dataset-links">
 <p><strong>Harmonized Data (Zenodo):</strong> <a href="https://doi.org/10.5281/zenodo.17347389">10.5281/zenodo.17347389</a></p>
@@ -79,6 +79,7 @@ Hawks, Z. W., Strong, R., Jung, L., Beck, E. D., Passell, E. J., Grinspoon, E., 
 
 ## Changelog
 
+- **2026-11-30** (1.0.0) *metadata change*: Fixed incorrect license.
 - **2026-10-14** (1.0.0) *metadata change*: Removed the internal coding_file field.
 - **2026-04-27** (1.0.0) *metadata change*: Fix 'extraversion' typo in variable coding.
 - **2025-10-14** (1.0.0) *data change*: Initial release.

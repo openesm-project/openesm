@@ -9,6 +9,12 @@
   "dataset_version": "1.0.0",
   "changelog": [
     {
+      "date": "2026-11-30",
+      "description": "Fixed incorrect license.",
+      "type": "metadata",
+      "dataset_version": "1.0.0"
+    },
+    {
       "date": "2026-10-14",
       "description": "Removed the internal coding_file field.",
       "type": "metadata",
@@ -28,7 +34,7 @@
     }
   ],
   "link_to_data": "https://github.com/zwihawks/PredictingMomentaryCog",
-  "license": "CC BY-NC 4.0",
+  "license": "MIT",
   "link_to_codebook": "https://pmc.ncbi.nlm.nih.gov/articles/instance/10264553/bin/NIHMS1858073-supplement-1.pdf",
   "link_to_code": "https://github.com/zwihawks/PredictingMomentaryCog",
   "n_participants": 122,
