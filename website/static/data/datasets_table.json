@@ -915,6 +915,21 @@
     "url": "/datasets/0073_sicorello/"
   },
   {
+    "dataset_id": "0074_schmitz",
+    "first_author": "Schmitz",
+    "year": 2021,
+    "topics": "mood, experimental study, facial affect, distrust",
+    "n_participants": 42,
+    "n_time_points": 42,
+    "n_days": "7",
+    "n_beeps_per_day": "6",
+    "n_variables": 35,
+    "cross_sectional_available": "no",
+    "passive_data_available": "no",
+    "raw_time_stamp": "yes",
+    "url": "/datasets/0074_schmitz/"
+  },
+  {
     "dataset_id": "0075_ballou",
     "first_author": "Ballou",
     "year": 2025,

@@ -9,6 +9,12 @@
   "dataset_version": "1.0.0",
   "changelog": [
     {
+      "date": "2026-12-11",
+      "description": "Fixed links to external data and code.",
+      "type": "metadata",
+      "dataset_version": "1.0.0"
+    },
+    {
       "date": "2026-10-14",
       "description": "Removed the internal coding_file field.",
       "type": "metadata",
@@ -21,10 +27,10 @@
       "dataset_version": "1.0.0"
     }
   ],
-  "link_to_data": "https://journals-sagepub-com.ezproxy.ub.uni-marburg.de/doi/10.1177/1073191116645909#supplementary-materials",
+  "link_to_data": "https://journals.sagepub.com/doi/10.1177/1073191116645909#supplementary-materials",
   "license": "CC BY-NC 4.0",
   "link_to_codebook": "-",
-  "link_to_code": "https://journals-sagepub-com.ezproxy.ub.uni-marburg.de/doi/10.1177/1073191116645909#supplementary-materials",
+  "link_to_code": "https://journals.sagepub.com/doi/10.1177/1073191116645909#supplementary-materials",
   "n_participants": 95,
   "n_time_points": 70,
   "n_days": "7",

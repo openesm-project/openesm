@@ -1,11 +1,11 @@
 ---
 title: "Nestler (2022)"
-date: 2026-10-14
+date: 2026-12-09
 draft: false
-description: "Experience sampling (ESM) dataset by Nestler (2022) on personality, affect, motivation: 85 participants, 82 time points over 82 days, sampled 1x/day unclear schedule. Harmonized and openly available via openESM."
+description: "Experience sampling (ESM) dataset by Nestler (2022) on personality, affect, motivation: 85 participants (Adults residing in Leipzig (Germany) and surrounding areas), 82 time points over 82 days, sampled 1x/day unclear schedule. Harmonized and openly available via openESM."
 dataset_id: "0002_nestler"
 dataset_version: "2.0.0"
-date_modified: "2026-10-14"
+date_modified: "2026-12-09"
 first_author: "Nestler"
 year: 2022
 paper_doi: "https://doi.org/10.1007/s11336-021-09787-w"
@@ -17,7 +17,7 @@ n_time_points: 82
 n_days: "82"
 topics: "personality, affect, motivation"
 sampling_scheme: "1x/day unclear schedule"
-participants: "unclear"
+participants: "Adults residing in Leipzig (Germany) and surrounding areas"
 ---
 
 <div class="dataset-access-box">
@@ -42,7 +42,7 @@ participants: "unclear"
 <div class="dataset-meta-card">
 <h2>Data Characteristics</h2>
 <ul>
-<li><strong>Participants:</strong> 85 (unclear)</li>
+<li><strong>Participants:</strong> 85 (Adults residing in Leipzig (Germany) and surrounding areas)</li>
 <li><strong>Time Points:</strong> 82</li>
 <li><strong>Days:</strong> 82</li>
 <li><strong>Beeps per Day:</strong> 1</li>
@@ -82,6 +82,7 @@ Nestler, S., & Humberg, S. (2022). A lasso and a regression tree mixed-effect mo
 
 ## Changelog
 
+- **2026-12-09** (2.0.0) *metadata change*: Updated sample description
 - **2026-10-14** (2.0.0) *metadata change*: Removed the internal coding_file field.
 - **2026-09-25** (2.0.0) *data change*: Removal of uncleaned static data pending privacy review.
 - **2026-04-27** (1.0.0) *metadata change*: Change Likert variables from 'numeric' to 'rating_scale'.

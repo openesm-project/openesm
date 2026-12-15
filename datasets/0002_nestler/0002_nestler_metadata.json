@@ -9,6 +9,12 @@
   "dataset_version": "2.0.0",
   "changelog": [
     {
+      "date": "2026-12-09",
+      "description": "Updated sample description",
+      "type": "metadata",
+      "dataset_version": "2.0.0"
+    },
+    {
       "date": "2026-10-14",
       "description": "Removed the internal coding_file field.",
       "type": "metadata",
@@ -47,7 +53,7 @@
   "implicit_missingness": "yes",
   "raw_time_stamp": "no",
   "sampling_scheme": "1x/day unclear schedule",
-  "participants": "unclear",
+  "participants": "Adults residing in Leipzig (Germany) and surrounding areas",
   "additional_comments": "part of the FLIP study",
   "coder_data": "Björn Siepe",
   "coder_metadata": "Björn Siepe",

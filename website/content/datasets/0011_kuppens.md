@@ -1,17 +1,17 @@
 ---
 title: "Kuppens (2016)"
-date: 2026-10-14
+date: 2026-12-11
 draft: false
 description: "Experience sampling (ESM) dataset by Kuppens (2016) on neuroticism, affect, emotion: 95 participants (undergraduate students), 70 time points over 7 days, sampled 10x/day random 90-minute intervals. Harmonized and openly available via openESM."
 dataset_id: "0011_kuppens"
 dataset_version: "1.0.0"
-date_modified: "2026-10-14"
+date_modified: "2026-12-11"
 first_author: "Kuppens"
 year: 2016
 paper_doi: "https://doi.org/10.1177/1073191116645909"
 zenodo_doi: "10.5281/zenodo.17347412"
 license: "CC BY-NC 4.0"
-link_to_data: "https://journals-sagepub-com.ezproxy.ub.uni-marburg.de/doi/10.1177/1073191116645909#supplementary-materials"
+link_to_data: "https://journals.sagepub.com/doi/10.1177/1073191116645909#supplementary-materials"
 n_participants: 95
 n_time_points: 70
 n_days: "7"
@@ -62,9 +62,9 @@ participants: "undergraduate students"
 </ul>
 <div class="dataset-links">
 <p><strong>Harmonized Data (Zenodo):</strong> <a href="https://doi.org/10.5281/zenodo.17347412">10.5281/zenodo.17347412</a></p>
-<p><strong>Original Source Data:</strong> <a href="https://journals-sagepub-com.ezproxy.ub.uni-marburg.de/doi/10.1177/1073191116645909#supplementary-materials">https://journals-sagepub-com.ezproxy.ub.uni-marburg.de/doi/10.1177/1073191116645909#supplementary-materials</a> <span class="dataset-link-note">(not harmonized, for reference only)</span></p>
+<p><strong>Original Source Data:</strong> <a href="https://journals.sagepub.com/doi/10.1177/1073191116645909#supplementary-materials">https://journals.sagepub.com/doi/10.1177/1073191116645909#supplementary-materials</a> <span class="dataset-link-note">(not harmonized, for reference only)</span></p>
 
-<p><strong>Code:</strong> <a href="https://journals-sagepub-com.ezproxy.ub.uni-marburg.de/doi/10.1177/1073191116645909#supplementary-materials">https://journals-sagepub-com.ezproxy.ub.uni-marburg.de/doi/10.1177/1073191116645909#supplementary-materials</a></p>
+<p><strong>Code:</strong> <a href="https://journals.sagepub.com/doi/10.1177/1073191116645909#supplementary-materials">https://journals.sagepub.com/doi/10.1177/1073191116645909#supplementary-materials</a></p>
 </div>
 </div>
 
@@ -87,6 +87,7 @@ Bringmann, L. F., Pe, M. L., Vissers, N., Ceulemans, E., Borsboom, D., Vanpaemel
 
 ## Changelog
 
+- **2026-12-11** (1.0.0) *metadata change*: Fixed links to external data and code.
 - **2026-10-14** (1.0.0) *metadata change*: Removed the internal coding_file field.
 - **2025-10-14** (1.0.0) *data change*: Initial release.
 
