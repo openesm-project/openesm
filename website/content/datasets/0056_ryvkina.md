@@ -1,11 +1,11 @@
 ---
 title: "Ryvkina (2023)"
-date: 2026-10-14
+date: 2026-12-21
 draft: false
 description: "Experience sampling (ESM) dataset by Ryvkina (2023) on COVID, personality, emotions, affect, interaction, activities: 327 participants (mostly college students), 84 time points over 14 days, sampled 6x/day at random times within the bounds of every participant's individually preferred time window, with at least 40 min. time lags between surveys. Harmonized and openly available via openESM."
 dataset_id: "0056_ryvkina"
-dataset_version: "1.0.0"
-date_modified: "2026-10-14"
+dataset_version: "3.0.0"
+date_modified: "2026-12-21"
 first_author: "Ryvkina"
 year: 2023
 paper_doi: "https://doi.org/10.5334/jopd.83"
@@ -87,6 +87,8 @@ Kroencke, L., Kuper, N., Mota, S., Geukes, K., Zeigler-Hill, V., & Back, M. D. (
 
 ## Changelog
 
+- **2026-12-21** (3.0.0) *data change*: Reupload codebooks.
+- **2026-12-21** (2.0.0) *data change*: Fixed time zone locale.
 - **2026-10-14** (1.0.0) *metadata change*: Removed the internal coding_file field.
 - **2025-10-18** (1.0.0) *data change*: Initial release.
 

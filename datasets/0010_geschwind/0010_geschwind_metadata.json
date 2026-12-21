@@ -9,6 +9,12 @@
   "dataset_version": "1.0.0",
   "changelog": [
     {
+      "date": "2026-12-21",
+      "description": "Fix license information.",
+      "type": "metadata",
+      "dataset_version": "1.0.0"
+    },
+    {
       "date": "2026-10-14",
       "description": "Removed the internal coding_file field.",
       "type": "metadata",
@@ -34,7 +40,7 @@
     }
   ],
   "link_to_data": "https://doi.org/10.1371/journal.pone.0060188.s004",
-  "license": "CC BY-NC 4.0",
+  "license": "CC-BY 4.0",
   "link_to_codebook": "-",
   "link_to_code": "https://doi.org/10.1371/journal.pone.0060188.s001",
   "n_participants": 130,

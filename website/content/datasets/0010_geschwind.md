@@ -1,16 +1,16 @@
 ---
 title: "Geschwind (2013)"
-date: 2026-10-14
+date: 2026-12-21
 draft: false
 description: "Experience sampling (ESM) dataset by Geschwind (2013) on depression, neuroticism, mood: 130 participants (individuals with residual depressive symptoms), 200 time points over 20 days, sampled 10x/day 90-minute interval. Harmonized and openly available via openESM."
 dataset_id: "0010_geschwind"
 dataset_version: "1.0.0"
-date_modified: "2026-10-14"
+date_modified: "2026-12-21"
 first_author: "Geschwind"
 year: 2013
 paper_doi: "https://doi.org/10.1371/journal.pone.0060188"
 zenodo_doi: "10.5281/zenodo.17347473"
-license: "CC BY-NC 4.0"
+license: "CC-BY 4.0"
 link_to_data: "https://doi.org/10.1371/journal.pone.0060188.s004"
 n_participants: 130
 n_time_points: 200
@@ -58,7 +58,7 @@ participants: "individuals with residual depressive symptoms"
 <ul>
 <li><strong>Cross-sectional Data:</strong> yes</li>
 <li><strong>Passive Sensor Data:</strong> no</li>
-<li><strong>License:</strong> CC BY-NC 4.0</li>
+<li><strong>License:</strong> CC-BY 4.0</li>
 </ul>
 <div class="dataset-links">
 <p><strong>Harmonized Data (Zenodo):</strong> <a href="https://doi.org/10.5281/zenodo.17347473">10.5281/zenodo.17347473</a></p>
@@ -87,6 +87,7 @@ Bringmann, L. F., Vissers, N., Wichers, M., Geschwind, N., Kuppens, P., Peeters,
 
 ## Changelog
 
+- **2026-12-21** (1.0.0) *metadata change*: Fix license information.
 - **2026-10-14** (1.0.0) *metadata change*: Removed the internal coding_file field.
 - **2026-06-11** (1.0.0) *metadata change*: Fix information about number of participants.
 - **2026-04-27** (1.0.0) *metadata change*: Fix information about sampling scheme.

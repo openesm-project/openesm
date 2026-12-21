@@ -9,6 +9,12 @@
   "dataset_version": "2.0.0",
   "changelog": [
     {
+      "date": "2026-12-21",
+      "description": "Fix license info.",
+      "type": "metadata",
+      "dataset_version": "2.0.0"
+    },
+    {
       "date": "2026-10-14",
       "description": "Removed the internal coding_file field.",
       "type": "metadata",
@@ -34,7 +40,7 @@
     }
   ],
   "link_to_data": "https://github.com/Luca-Menghini/ESMscales-workplaceStress",
-  "license": "GPL-3.0",
+  "license": "CC-BY 4.0",
   "link_to_codebook": "https://osf.io/87a9p/files/osfstorage",
   "link_to_code": "https://github.com/Luca-Menghini/ESMscales-workplaceStress/tree/main/S3_dataAnalysis",
   "n_participants": 211,

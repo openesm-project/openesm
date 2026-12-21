@@ -1,16 +1,16 @@
 ---
 title: "Menghini (2023)"
-date: 2026-10-14
+date: 2026-12-21
 draft: false
 description: "Experience sampling (ESM) dataset by Menghini (2023) on workplace stress, mood: 211 participants (full-time office workers), 21 time points over 3 days, sampled 7x/day random schedule. Harmonized and openly available via openESM."
 dataset_id: "0022_menghini"
 dataset_version: "2.0.0"
-date_modified: "2026-10-14"
+date_modified: "2026-12-21"
 first_author: "Menghini"
 year: 2023
 paper_doi: "https://doi.org/10.1027/1015-5759/a000725"
 zenodo_doi: "10.5281/zenodo.17347537"
-license: "GPL-3.0"
+license: "CC-BY 4.0"
 link_to_data: "https://github.com/Luca-Menghini/ESMscales-workplaceStress"
 n_participants: 211
 n_time_points: 21
@@ -58,7 +58,7 @@ participants: "full-time office workers"
 <ul>
 <li><strong>Cross-sectional Data:</strong> yes</li>
 <li><strong>Passive Sensor Data:</strong> no</li>
-<li><strong>License:</strong> GPL-3.0</li>
+<li><strong>License:</strong> CC-BY 4.0</li>
 </ul>
 <div class="dataset-links">
 <p><strong>Harmonized Data (Zenodo):</strong> <a href="https://doi.org/10.5281/zenodo.17347537">10.5281/zenodo.17347537</a></p>
@@ -79,6 +79,7 @@ Menghini, L., Pastore, M., & Balducci, C. (2023). Workplace stress in real time.
 
 ## Changelog
 
+- **2026-12-21** (2.0.0) *metadata change*: Fix license info.
 - **2026-10-14** (2.0.0) *metadata change*: Removed the internal coding_file field.
 - **2026-09-25** (2.0.0) *data change*: Removal of uncleaned static data pending privacy review.
 - **2026-09-09** (1.0.0) *metadata change*: Fix information about number of participants.

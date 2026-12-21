@@ -2,12 +2,24 @@
   "first_author": "van Woerkom",
   "dataset_id": "0063",
   "year": 2022,
-  "reference_a": "@article{vanwoerkom2022,\n  title = {Networks of happiness: {{Applying}} a network approach to well-being in the general population},\n  shorttitle = {Networks of happiness},\n  author = {family=Woerkom, given=Marianne, prefix=van, useprefix=false and Constantin, Mihai and Janssens, Mayke and Reijnders, Jennifer and Jacobs, Nele and Lataster, Johan},\n  date = {2022-10-01},\n  journaltitle = {Journal of Happiness Studies},\n  shortjournal = {J Happiness Stud},\n  volume = {23},\n  number = {7},\n  pages = {3215--3231},\n  issn = {1573-7780},\n  doi = {10.1007/s10902-022-00546-x}\n}",
+  "reference_a": "@article{vanwoerkom2022,\n  title = {Networks of happiness: {{Applying}} a network approach to well-being in the general population},\n  shorttitle = {Networks of happiness},\n  author = {family=Woerkom, given=Marianne, prefix=van, useprefix=true and Constantin, Mihai and Janssens, Mayke and Reijnders, Jennifer and Jacobs, Nele and Lataster, Johan},\n  date = {2022-10-01},\n  journaltitle = {Journal of Happiness Studies},\n  shortjournal = {J Happiness Stud},\n  volume = {23},\n  number = {7},\n  pages = {3215--3231},\n  issn = {1573-7780},\n  doi = {10.1007/s10902-022-00546-x}\n}",
   "reference_b": null,
   "paper_doi": "https://doi.org/10.1007/s10902-022-00546-x",
   "zenodo_doi": "10.5281/zenodo.17361708",
-  "dataset_version": "3.0.0",
+  "dataset_version": "4.0.0",
   "changelog": [
+    {
+      "date": "2026-12-21",
+      "description": "Fixed time zone locale.",
+      "type": "data",
+      "dataset_version": "4.0.0"
+    },
+    {
+      "date": "2026-12-21",
+      "description": "Fix prefix in bibtex entry.",
+      "type": "metadata",
+      "dataset_version": "3.0.0"
+    },
     {
       "date": "2026-10-14",
       "description": "Removed the internal coding_file field.",
